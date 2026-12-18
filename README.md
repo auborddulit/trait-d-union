@@ -36,9 +36,9 @@ Une deuxième catégorie donne une icône au trait à des apps d'autres éditeur
 
 ## Installer
 
-Télécharge `Trait-d-Union.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le.
+Télécharge `TraitDUnion.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le.
 
-Tant que la clé de signature n'est pas dans les Secrets GitHub, la fabrication produit une **appli d'essai** (`….traitdunion.dev`), à prendre dans l'onglet *Actions* (fichier `Trait-d-Union-apk`).
+Chaque demande de fusion fournit aussi une **appli d'essai** (`….traitdunion.dev`, qui s'installe à côté de la vraie), à prendre dans l'onglet *Actions* (artefact `apk-essai`).
 
 ## Vie privée
 
