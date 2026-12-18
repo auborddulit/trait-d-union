@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- GF Connect, style Arcticons : une cuve de brassage avec son écran de commande. Dessin original, pas le logo de la marque. -->
+  <path d="M12 16h24v21a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3Z"/>
+  <path d="M10.5 16h27"/>
+  <path d="M22 16v-2.5h4V16"/>
+  <path d="M19 24h10v6H19Z"/>
+  <path d="M36 34h3v3"/>
+  <path d="M17.5 11c-1.2-1.2 1.2-2.3 0-3.5"/>
+  <path d="M30.5 11c-1.2-1.2 1.2-2.3 0-3.5"/>
+</svg>

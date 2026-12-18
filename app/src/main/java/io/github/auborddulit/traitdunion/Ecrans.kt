@@ -65,10 +65,11 @@ private const val DEPOT = "https://github.com/auborddulit/trait-d-union"
 /** Une icône du pack : le dessin (fabriqué par outils/generer.py) et le nom de l'app. */
 private data class Icone(val dessin: Int, val nom: String)
 
-private fun iconesDuPack(context: Context): List<Icone> {
+/** Les icônes d'une liste fabriquée par outils/generer.py : [tableauNoms] et [tableauDessins] vont ensemble. */
+private fun iconesDuPack(context: Context, tableauNoms: Int, tableauDessins: Int): List<Icone> {
     val res = context.resources
-    val noms = res.getStringArray(R.array.tdu_noms)
-    val dessins = res.obtainTypedArray(R.array.tdu_dessins)
+    val noms = res.getStringArray(tableauNoms)
+    val dessins = res.obtainTypedArray(tableauDessins)
     try {
         return noms.indices.map { Icone(dessins.getResourceId(it, 0), noms[it]) }
     } finally {
@@ -104,7 +105,8 @@ private fun Defilant(content: @Composable () -> Unit) {
 fun EcranAccueil(onReglages: () -> Unit) {
     val context = LocalContext.current
     val c = Kit.couleurs
-    val icones = remember { iconesDuPack(context) }
+    val icones = remember { iconesDuPack(context, R.array.tdu_noms, R.array.tdu_dessins) }
+    val autres = remember { iconesDuPack(context, R.array.tdu_autres_noms, R.array.tdu_autres_dessins) }
     Column(Modifier.fillMaxSize()) {
         EnTeteAccueil(
             icone = painterResource(R.drawable.ic_trait),
@@ -128,18 +130,31 @@ fun EcranAccueil(onReglages: () -> Unit) {
                 Text(stringResource(R.string.mode_emploi_texte), style = MaterialTheme.typography.bodyMedium, color = c.texteAccentDoux)
             }
             TitreSection(pluralStringResource(R.plurals.nombre_icones, icones.size, icones.size))
-            Carte(espacement = 8.dp) {
-                icones.chunked(4).forEach { rangee ->
-                    Row(Modifier.fillMaxWidth()) {
-                        rangee.forEach { CaseIcone(it, Modifier.weight(1f)) }
-                        repeat(4 - rangee.size) { Spacer(Modifier.weight(1f)) }
-                    }
-                }
+            GrilleIcones(icones)
+            if (autres.isNotEmpty()) {
+                TitreSection(pluralStringResource(R.plurals.autres_icones_titre, autres.size, autres.size))
+                Text(
+                    stringResource(R.string.autres_icones_texte), style = MaterialTheme.typography.bodySmall, color = c.texteSecondaire,
+                    modifier = Modifier.padding(start = 10.dp, end = 10.dp, bottom = 8.dp),
+                )
+                GrilleIcones(autres)
             }
             Text(
                 stringResource(R.string.nouvelles_apps), style = MaterialTheme.typography.bodySmall, color = c.texteSecondaire,
                 textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(vertical = 20.dp, horizontal = 16.dp),
             )
+        }
+    }
+}
+
+@Composable
+private fun GrilleIcones(icones: List<Icone>) {
+    Carte(espacement = 8.dp) {
+        icones.chunked(4).forEach { rangee ->
+            Row(Modifier.fillMaxWidth()) {
+                rangee.forEach { CaseIcone(it, Modifier.weight(1f)) }
+                repeat(4 - rangee.size) { Spacer(Modifier.weight(1f)) }
+            }
         }
     }
 }

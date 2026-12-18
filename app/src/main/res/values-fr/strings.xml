@@ -10,6 +10,11 @@
         <item quantity="one">%d icône</item>
         <item quantity="other">%d icônes</item>
     </plurals>
+    <plurals name="autres_icones_titre">
+        <item quantity="one">Autres icônes · %d</item>
+        <item quantity="other">Autres icônes · %d</item>
+    </plurals>
+    <string name="autres_icones_texte">Des icônes au trait pour des apps qui n\'en ont pas encore dans Arcticons.</string>
     <string name="nouvelles_apps">Une nouvelle app avec son icône au trait arrive ici à la prochaine version du pack.</string>
 
     <!-- Réglages -->

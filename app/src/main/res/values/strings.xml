@@ -13,6 +13,11 @@
         <item quantity="one">%d icon</item>
         <item quantity="other">%d icons</item>
     </plurals>
+    <plurals name="autres_icones_titre">
+        <item quantity="one">Other icons · %d</item>
+        <item quantity="other">Other icons · %d</item>
+    </plurals>
+    <string name="autres_icones_texte">Line icons for apps that don\'t have one in Arcticons yet.</string>
     <string name="nouvelles_apps">A new app with its line icon shows up here in the next version of the pack.</string>
 
     <!-- Réglages -->

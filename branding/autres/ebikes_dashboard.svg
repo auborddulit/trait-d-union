@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- eBikes Dashboard, style Arcticons : un compteur de vitesse au-dessus d'un vélo. Dessin original, pas le logo de la marque. -->
+  <path d="M14 15A10 10 0 0 1 34 15"/>
+  <path d="M17.94 11.5L15.34 10"/>
+  <path d="M24 8L24 5"/>
+  <path d="M30.06 11.5L32.66 10"/>
+  <path d="M24 15L28.59 8.45"/>
+  <path d="M25.2 15A1.2 1.2 0 1 1 22.8 15A1.2 1.2 0 1 1 25.2 15Z"/>
+  <path d="M20 34A8 8 0 1 1 4 34A8 8 0 1 1 20 34Z"/>
+  <path d="M44 34A8 8 0 1 1 28 34A8 8 0 1 1 44 34Z"/>
+  <path d="M12 34L19 22H31L36 34"/>
+  <path d="M19 22L24 34H12"/>
+  <path d="M31 22L29 17H26"/>
+  <path d="M16 19H21"/>
+</svg>

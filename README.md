@@ -26,6 +26,14 @@ Une app qui n'a pas encore de dessin est sautée. Son icône arrive toute seule 
 
 **Ajouter une app** : une ligne dans `sources.json`, avec le dépôt, le nom du dessin, l'identifiant de l'app et son activité de lancement.
 
+### Autres icônes
+
+Une deuxième catégorie donne une icône au trait à des apps d'autres éditeurs qui n'en ont pas dans Arcticons : La Fourche, Courses U, GF Connect, eBikes Dashboard, Phaserunner, PanneauPocket, Zettle, Libre SMS Backup, Anton Paar Homebrew et KBHB.
+
+- Ce sont des **dessins originaux** qui montrent ce que fait l'app (un chariot, une fourche, un compteur…), **pas les logos** des marques. Les noms des apps servent seulement à les désigner.
+- Ils sont rangés dans [`branding/autres/`](branding/autres) et listés dans `sources.json` (partie `autres`). Aperçu : [`docs/autres-icones.png`](docs/autres-icones.png).
+- L'activité de lancement de ces apps n'est pas connue : Paillasson les reconnaît par leur identifiant, mais d'autres lanceurs peuvent ne pas les trouver.
+
 ## Installer
 
 Télécharge `Trait-d-Union.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le.
@@ -51,6 +59,7 @@ A line icon pack for my Android apps, in the [Arcticons](https://github.com/Arct
 *All your apps, in a single stroke.*
 
 - Use it with Paillasson as a **fallback pack** next to Arcticons, or alone with any launcher that reads ADW / Nova icon packs.
+- An “Other icons” category adds original line drawings (not the brands' logos) for third-party apps missing from Arcticons.
 - The icons come from each app's repository (`branding/arcticons/<name>.svg`) and are fetched at every build and once a week (see `sources.json` and `outils/generer.py`).
 - Privacy: nothing leaves the phone; the app has no permission at all.
 - License: code GPL-3.0-or-later, icons CC BY-SA 4.0.
