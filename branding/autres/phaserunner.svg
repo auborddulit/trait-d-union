@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Phaserunner, style Arcticons : une roue à moteur électrique et son contrôleur. Dessin original, pas le logo de la marque. -->
+  <path d="M35 28A15 15 0 1 1 5 28A15 15 0 1 1 35 28Z"/>
+  <path d="M33 28A13 13 0 1 1 7 28A13 13 0 1 1 33 28Z"/>
+  <path d="M26 28A6 6 0 1 1 14 28A6 6 0 1 1 26 28Z"/>
+  <path d="M21 22.5 L17.5 28.5 H20.5 L19 33.5 L23 27 H20 Z"/>
+  <path d="M26.5 28L32.5 28"/>
+  <path d="M25.63 24.75L30.83 21.75"/>
+  <path d="M23.25 22.37L26.25 17.17"/>
+  <path d="M20 21.5L20 15.5"/>
+  <path d="M16.75 22.37L13.75 17.17"/>
+  <path d="M14.37 24.75L9.17 21.75"/>
+  <path d="M13.5 28L7.5 28"/>
+  <path d="M14.37 31.25L9.17 34.25"/>
+  <path d="M16.75 33.63L13.75 38.83"/>
+  <path d="M20 34.5L20 40.5"/>
+  <path d="M23.25 33.63L26.25 38.83"/>
+  <path d="M25.63 31.25L30.83 34.25"/>
+  <path d="M20 28L34 16H40"/>
+  <path d="M34 16L31 10"/>
+  <path d="M28 10H34"/>
+  <path d="M37 26H43A1 1 0 0 1 44 27V31A1 1 0 0 1 43 32H37A1 1 0 0 1 36 31V27A1 1 0 0 1 37 26Z"/>
+  <path d="M36 29C30 29 28 27 26 27"/>
+</svg>

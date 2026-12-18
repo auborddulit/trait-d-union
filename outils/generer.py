@@ -9,6 +9,9 @@ Pour chaque app de sources.json, l'outil :
 Une app dont le dessin n'existe pas encore est simplement sautée : son icône arrivera toute seule
 à la fabrication suivante. Le dessin du pack lui-même est pris dans ce dépôt.
 
+Les « autres icônes » (apps d'autres éditeurs, absentes d'Arcticons) sont dessinées dans ce dépôt,
+sous branding/autres/, et forment une deuxième catégorie du pack.
+
 Utilisation :
     python3 outils/generer.py SORTIE            # télécharge les dessins
     python3 outils/generer.py SORTIE --local D   # prend les dessins dans le dossier D (essais)
@@ -249,7 +252,10 @@ def echapper(s):
 
 def composants(entree):
     paquets = [entree["paquet"]] + [entree["paquet"] + v for v in entree.get("variantes", [])]
-    return [f"ComponentInfo{{{p}/{entree['activite']}}}" for p in paquets]
+    # Activité de lancement inconnue : on met le paquet à sa place. Paillasson, qui compare aussi
+    # le paquet seul, reconnaît l'app ; les autres lanceurs, non.
+    activite = entree.get("activite") or entree["paquet"]
+    return [f"ComponentInfo{{{p}/{activite}}}" for p in paquets]
 
 
 def generer(sortie, local=None):
@@ -262,12 +268,15 @@ def generer(sortie, local=None):
 
     presentes, sautees, empreinte = [], [], hashlib.sha256()
     pack = dict(config["pack"], nom=config["pack"]["nom"])
-    for entree in config["apps"] + [pack]:
+    autres = [dict(e, autre=True) for e in config.get("autres", [])]
+    for entree in config["apps"] + [pack] + autres:
         dessin = entree["dessin"]
         if not re.fullmatch(r"[a-z][a-z0-9_]*", dessin):
             sys.exit(f"Nom de dessin invalide pour Android : {dessin}")
         if entree is pack:
             texte, origine = lire_local(RACINE / "branding" / "arcticons", dessin)
+        elif entree.get("autre"):
+            texte, origine = lire_local(RACINE / "branding" / "autres", dessin)
         elif local:
             texte, origine = lire_local(local, dessin)
         else:
@@ -287,7 +296,8 @@ def generer(sortie, local=None):
 
     for s in sautees:
         print(f"  · sauté : {s}")
-    apps = [e for e in presentes if e is not pack]
+    apps = [e for e in presentes if e is not pack and not e.get("autre")]
+    les_autres = [e for e in presentes if e.get("autre")]
     if not apps:
         sys.exit("Aucune icône récupérée : la fabrication s'arrête.")
 
@@ -301,7 +311,10 @@ def generer(sortie, local=None):
     (Path(sortie) / "assets" / "appfilter.xml").write_text(filtre, "utf-8")
 
     liste = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>", "    <version>1</version>", '    <category title="Trait d\'Union" />']
-    liste += [f'    <item drawable="{e["dessin"]}" />' for e in presentes]
+    liste += [f'    <item drawable="{e["dessin"]}" />' for e in presentes if not e.get("autre")]
+    if les_autres:
+        liste.append('    <category title="Autres icônes" />')
+        liste += [f'    <item drawable="{e["dessin"]}" />' for e in les_autres]
     liste.append("</resources>\n")
     liste = "\n".join(liste)
     (res / "xml" / "drawable.xml").write_text(liste, "utf-8")
@@ -313,10 +326,14 @@ def generer(sortie, local=None):
     valeurs += [f"        <item>@drawable/{e['dessin']}</item>" for e in apps]
     valeurs += ["    </array>", '    <string-array name="tdu_noms" translatable="false">']
     valeurs += [f"        <item>{echapper(e['nom'])}</item>" for e in apps]
+    valeurs += ["    </string-array>", '    <array name="tdu_autres_dessins">']
+    valeurs += [f"        <item>@drawable/{e['dessin']}</item>" for e in les_autres]
+    valeurs += ["    </array>", '    <string-array name="tdu_autres_noms" translatable="false">']
+    valeurs += [f"        <item>{echapper(e['nom'])}</item>" for e in les_autres]
     valeurs += ["    </string-array>", "</resources>\n"]
     (res / "values" / "tdu_icones.xml").write_text("\n".join(valeurs), "utf-8")
     (Path(sortie) / "empreinte.txt").write_text(empreinte.hexdigest()[:16] + "\n", "utf-8")
-    print(f"{len(apps)} icône(s) d'app dans le pack · empreinte {empreinte.hexdigest()[:16]}")
+    print(f"{len(apps)} icône(s) de mes apps et {len(les_autres)} autre(s) icône(s) · empreinte {empreinte.hexdigest()[:16]}")
 
 
 if __name__ == "__main__":
