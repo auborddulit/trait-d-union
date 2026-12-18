@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Trait d\'Union</string>
+    <string name="nom_debut" translatable="false">Trait d\'</string>
+    <string name="nom_fin" translatable="false">Union</string>
+    <string name="signature">All your apps, in a single stroke.</string>
+
+    <!-- Accueil -->
+    <string name="intro">Line icons for your apps, for Paillasson or another launcher.</string>
+    <string name="mode_emploi_titre">How to use it</string>
+    <string name="mode_emploi_texte">In Paillasson: Settings → Fallback pack → Trait d\'Union. Apps missing from your first pack will get these icons.</string>
+    <plurals name="nombre_icones">
+        <item quantity="one">%d icon</item>
+        <item quantity="other">%d icons</item>
+    </plurals>
+    <string name="nouvelles_apps">A new app with its line icon shows up here in the next version of the pack.</string>
+
+    <!-- Réglages -->
+    <string name="langue_francais" translatable="false">Français</string>
+    <string name="langue_anglais" translatable="false">English</string>
+    <string name="langue_aide">“System” follows the language of your phone.</string>
+    <string name="pied_version" translatable="false">Trait d\'Union %1$s · GPL-3.0</string>
+
+    <!-- À propos -->
+    <string name="licence_code">Code license</string>
+    <string name="licence_icones">Icon license</string>
+    <string name="credit_arcticons">Icons in the Arcticons style</string>
+    <string name="journal_absent">The changelog could not be read.</string>
+    <string name="lib_kit">Design kit (auborddulit)</string>
+    <string name="lib_compose">Jetpack Compose and AndroidX</string>
+    <string name="lib_outfit">Outfit font</string>
+</resources>

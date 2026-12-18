@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="signature">Toutes tes apps, d\'un seul trait.</string>
+
+    <!-- Accueil -->
+    <string name="intro">Les icônes au trait de tes apps, pour Paillasson ou un autre lanceur.</string>
+    <string name="mode_emploi_titre">Comment l\'utiliser</string>
+    <string name="mode_emploi_texte">Dans Paillasson\u00A0: Réglages → Pack d\'appoint → Trait d\'Union. Les apps absentes de ton premier pack prendront ces icônes.</string>
+    <plurals name="nombre_icones">
+        <item quantity="one">%d icône</item>
+        <item quantity="other">%d icônes</item>
+    </plurals>
+    <string name="nouvelles_apps">Une nouvelle app avec son icône au trait arrive ici à la prochaine version du pack.</string>
+
+    <!-- Réglages -->
+    <string name="langue_aide">«\u00A0Système\u00A0» suit la langue du téléphone.</string>
+
+    <!-- À propos -->
+    <string name="licence_code">Licence du code</string>
+    <string name="licence_icones">Licence des icônes</string>
+    <string name="credit_arcticons">Icônes dans le style Arcticons</string>
+    <string name="journal_absent">Le journal des changements n\'a pas pu être lu.</string>
+    <string name="lib_kit">Kit graphisme (auborddulit)</string>
+    <string name="lib_compose">Jetpack Compose et AndroidX</string>
+    <string name="lib_outfit">Police Outfit</string>
+</resources>
