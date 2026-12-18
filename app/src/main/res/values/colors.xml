@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fond de l'icône de l'appli : le même gris très sombre que Data Vador et Ticketoscope. -->
+    <color name="ic_launcher_background">#14181A</color>
+</resources>

@@ -1,0 +1,56 @@
+<img src="docs/icon.png" alt="" width="96" align="right">
+
+# Trait d'Union
+
+Un pack d'icônes au trait pour mes apps Android, dans le style [Arcticons](https://github.com/Arcticons-Team/Arcticons), **sans Google et sans compte**.
+
+*Toutes tes apps, d'un seul trait.*
+
+## Ce qu'elle fait
+
+- Elle donne une icône au trait blanc à mes apps : Padpermi, Task Norris, Data Vador, Paillasson, The Fridge Door, Gust Busters, Ticketoscope, The French Tchou, Sudo Sandwich et All Your Tank.
+- Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Trait d'Union comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Trait d'Union.
+- Elle marche aussi seule, avec n'importe quel lanceur qui lit les packs d'icônes (format ADW / Nova).
+
+<p><img src="docs/apercu.png" width="420" alt="Écran d'accueil de Trait d'Union, en clair et en sombre"></p>
+
+### D'où viennent les icônes
+
+Chaque app range son dessin au trait dans son propre dépôt, sous `branding/arcticons/<nom>.svg`. À chaque fabrication, et une fois par semaine, GitHub Actions :
+
+1. récupère ces dessins (liste des apps dans [`sources.json`](sources.json)) ;
+2. les convertit en icônes Android ([`outils/generer.py`](outils/generer.py)) ;
+3. écrit la table qui dit quelle icône va à quelle app (`appfilter.xml`), puis fabrique l'APK.
+
+Une app qui n'a pas encore de dessin est sautée. Son icône arrive toute seule à la fabrication suivante.
+
+**Ajouter une app** : une ligne dans `sources.json`, avec le dépôt, le nom du dessin, l'identifiant de l'app et son activité de lancement.
+
+## Installer
+
+Télécharge `Trait-d-Union.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le.
+
+Tant que la clé de signature n'est pas dans les Secrets GitHub, la fabrication produit une **appli d'essai** (`….traitdunion.dev`), à prendre dans l'onglet *Actions* (fichier `Trait-d-Union-apk`).
+
+## Vie privée
+
+Rien : l'appli n'a pas accès à Internet. Elle n'a aucune permission.
+
+## Licence
+
+- Code : GPL-3.0 ou ultérieure ([`LICENSE`](LICENSE)).
+- Icônes : CC BY-SA 4.0, comme Arcticons ([`LICENCE-ICONES.md`](LICENCE-ICONES.md)).
+- Kit graphisme (sous-module `kit-graphisme-app/`) : MIT. Police Outfit : SIL Open Font License.
+
+---
+
+## English
+
+A line icon pack for my Android apps, in the [Arcticons](https://github.com/Arcticons-Team/Arcticons) style, without Google and without an account.
+
+*All your apps, in a single stroke.*
+
+- Use it with Paillasson as a **fallback pack** next to Arcticons, or alone with any launcher that reads ADW / Nova icon packs.
+- The icons come from each app's repository (`branding/arcticons/<name>.svg`) and are fetched at every build and once a week (see `sources.json` and `outils/generer.py`).
+- Privacy: nothing leaves the phone; the app has no permission at all.
+- License: code GPL-3.0-or-later, icons CC BY-SA 4.0.

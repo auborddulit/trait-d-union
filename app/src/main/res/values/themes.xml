@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fenêtre avant l'arrivée de Compose : fond du kit, sans barre de titre. -->
+    <style name="Theme.TraitDUnion" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/kit_fond</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

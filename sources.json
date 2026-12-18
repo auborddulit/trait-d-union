@@ -1,0 +1,16 @@
+{
+  "_lisezmoi": "Les apps du pack. Pour en ajouter une : son dépôt, le nom de son dessin au trait (branding/arcticons/<dessin>.svg), son identifiant et son activité de lancement. Les « variantes » sont les identifiants des versions d'essai (.dev, .debug).",
+  "apps": [
+    {"nom": "Padpermi", "depot": "padpermi", "dessin": "padpermi", "paquet": "io.github.auborddulit.padpermi", "activite": "io.github.auborddulit.padpermi.MainActivity"},
+    {"nom": "Task Norris", "depot": "task-norris", "dessin": "task_norris", "paquet": "io.github.auborddulit.tasknorris", "activite": "io.github.auborddulit.tasknorris.MainActivity", "variantes": [".debug"]},
+    {"nom": "Data Vador", "depot": "data-vador", "dessin": "data_vador", "paquet": "fr.auborddulit.widgetconso", "activite": "fr.auborddulit.widgetconso.MainActivity"},
+    {"nom": "Paillasson", "depot": "paillasson", "dessin": "paillasson", "paquet": "fr.auborddulit.paillasson", "activite": "fr.auborddulit.paillasson.settings.SettingsActivity"},
+    {"nom": "The Fridge Door", "depot": "the-fridge-door", "dessin": "the_fridge_door", "paquet": "fr.auborddulit.fridgedoor", "activite": "fr.auborddulit.fridgedoor.MainActivity"},
+    {"nom": "Gust Busters", "depot": "gust-busters", "dessin": "gust_busters", "paquet": "net.auborddulit.afwind", "activite": "net.gitsaibot.af.AfIntro", "variantes": [".debug"]},
+    {"nom": "Ticketoscope", "depot": "ticketoscope", "dessin": "ticketoscope", "paquet": "fr.ticketoscope", "activite": "fr.ticketoscope.MainActivity"},
+    {"nom": "The French Tchou", "depot": "the-french-tchou", "dessin": "the_french_tchou", "paquet": "io.github.auborddulit.tchou", "activite": "io.github.auborddulit.tchou.MainActivity", "variantes": [".dev"]},
+    {"nom": "Sudo Sandwich", "depot": "sudo-sandwich", "dessin": "sudo_sandwich", "paquet": "io.github.auborddulit.sudosandwich", "activite": "de.lukasneugebauer.nextcloudcookbook.core.presentation.MainActivity", "variantes": [".debug"]},
+    {"nom": "All Your Tank", "depot": "all-your-tank", "dessin": "all_your_tank", "paquet": "fr.allyourtank.app", "activite": "fr.allyourtank.app.MainActivity"}
+  ],
+  "pack": {"nom": "Trait d'Union", "dessin": "trait_d_union", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev"]}
+}
