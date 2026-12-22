@@ -1,5 +1,13 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-22
+
+### Français
+- Nouvelle icône au trait : MailGyver.
+
+### English
+- New line icon: MailGyver.
+
 ## 0.1 — 2026-12-18
 
 ### Français

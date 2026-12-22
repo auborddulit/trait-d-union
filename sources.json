@@ -10,7 +10,8 @@
     {"nom": "Ticketoscope", "depot": "ticketoscope", "dessin": "ticketoscope", "paquet": "fr.ticketoscope", "activite": "fr.ticketoscope.MainActivity"},
     {"nom": "The French Tchou", "depot": "the-french-tchou", "dessin": "the_french_tchou", "paquet": "io.github.auborddulit.tchou", "activite": "io.github.auborddulit.tchou.MainActivity", "variantes": [".dev"]},
     {"nom": "Sudo Sandwich", "depot": "sudo-sandwich", "dessin": "sudo_sandwich", "paquet": "io.github.auborddulit.sudosandwich", "activite": "de.lukasneugebauer.nextcloudcookbook.core.presentation.MainActivity", "variantes": [".debug"]},
-    {"nom": "All Your Tank", "depot": "all-your-tank", "dessin": "all_your_tank", "paquet": "fr.allyourtank.app", "activite": "fr.allyourtank.app.MainActivity"}
+    {"nom": "All Your Tank", "depot": "all-your-tank", "dessin": "all_your_tank", "paquet": "fr.allyourtank.app", "activite": "fr.allyourtank.app.MainActivity"},
+    {"nom": "MailGyver", "depot": "Manymail", "dessin": "mailgyver", "paquet": "io.github.auborddulit.mailgyver", "activite": "io.github.auborddulit.mailgyver.MainActivity"}
   ],
   "pack": {"nom": "Trait d'Union", "dessin": "trait_d_union", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev"]},
   "_autres": "Autres icônes : des apps d'autres éditeurs qui n'ont pas d'icône dans Arcticons. Dessins originaux (pas les logos des marques), rangés dans branding/autres/. Sans « activite » connue, seul un lanceur qui compare le paquet (comme Paillasson) les reconnaît.",
