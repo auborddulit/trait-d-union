@@ -8,7 +8,7 @@ Un pack d'icônes au trait pour mes apps Android, dans le style [Arcticons](http
 
 ## Ce qu'elle fait
 
-- Elle donne une icône au trait blanc à mes apps : Padpermi, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Sudo Sandwich, All Your Tank et MailGyver.
+- Elle donne une icône au trait blanc à mes apps : Padpermi, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Sudo Sandwich, All Your Tank, MailGyver et Mairie Poppins.
 - Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Trait d'Union comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Trait d'Union.
 - Elle marche aussi seule, avec n'importe quel lanceur qui lit les packs d'icônes (format ADW / Nova).
 
