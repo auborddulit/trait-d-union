@@ -4,9 +4,11 @@
 
 ### Français
 - The Fridge Door s'appelle maintenant Inspector Widget : nouvelle icône au trait, un agenda sur un ressort.
+- Nouvelle icône au trait : Mairie Poppins, et sa version d'essai.
 
 ### English
 - The Fridge Door is now called Inspector Widget: new line icon, a calendar on a spring.
+- New line icon: Mairie Poppins, and its test version.
 
 ## 0.1 — 2026-12-22
 
