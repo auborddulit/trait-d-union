@@ -5,7 +5,7 @@
     {"nom": "Task Norris", "depot": "task-norris", "dessin": "task_norris", "paquet": "io.github.auborddulit.tasknorris", "activite": "io.github.auborddulit.tasknorris.MainActivity", "variantes": [".debug"]},
     {"nom": "Data Vador", "depot": "data-vador", "dessin": "data_vador", "paquet": "fr.auborddulit.widgetconso", "activite": "fr.auborddulit.widgetconso.MainActivity"},
     {"nom": "Paillasson", "depot": "paillasson", "dessin": "paillasson", "paquet": "fr.auborddulit.paillasson", "activite": "fr.auborddulit.paillasson.settings.SettingsActivity"},
-    {"nom": "The Fridge Door", "depot": "the-fridge-door", "dessin": "the_fridge_door", "paquet": "fr.auborddulit.fridgedoor", "activite": "fr.auborddulit.fridgedoor.MainActivity"},
+    {"nom": "Inspector Widget", "depot": "inspector-widget", "dessin": "inspector_widget", "paquet": "fr.auborddulit.inspectorwidget", "activite": "fr.auborddulit.inspectorwidget.MainActivity"},
     {"nom": "Gust Busters", "depot": "gust-busters", "dessin": "gust_busters", "paquet": "net.auborddulit.afwind", "activite": "net.gitsaibot.af.AfIntro", "variantes": [".debug"]},
     {"nom": "Ticketoscope", "depot": "ticketoscope", "dessin": "ticketoscope", "paquet": "fr.ticketoscope", "activite": "fr.ticketoscope.MainActivity"},
     {"nom": "The French Tchou", "depot": "the-french-tchou", "dessin": "the_french_tchou", "paquet": "io.github.auborddulit.tchou", "activite": "io.github.auborddulit.tchou.MainActivity", "variantes": [".dev"]},
