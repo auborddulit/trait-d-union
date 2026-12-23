@@ -1,5 +1,13 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-23
+
+### Français
+- The Fridge Door s'appelle maintenant Inspector Widget : nouvelle icône au trait, un agenda sur un ressort.
+
+### English
+- The Fridge Door is now called Inspector Widget: new line icon, a calendar on a spring.
+
 ## 0.1 — 2026-12-22
 
 ### Français
