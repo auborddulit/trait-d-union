@@ -1,5 +1,17 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-24
+
+### Français
+- Padpermi s'appelle maintenant Dirty Hurry : nouvelle icône au trait, un insigne avec une horloge et une étoile.
+- Sudo Sandwich s'appelle maintenant Harry Popote : nouvelle icône au trait, un chaudron marqué d'un éclair.
+- Pour Android, ce sont de nouvelles apps : Padpermi et Sudo Sandwich, si elles sont encore installées, n'ont plus d'icône dans le pack.
+
+### English
+- Padpermi is now called Dirty Hurry: new line icon, a badge with a clock and a star.
+- Sudo Sandwich is now called Harry Popote: new line icon, a cauldron marked with a lightning bolt.
+- For Android these are new apps: Padpermi and Sudo Sandwich, if still installed, no longer have an icon in the pack.
+
 ## 0.1 — 2026-12-23
 
 ### Français
