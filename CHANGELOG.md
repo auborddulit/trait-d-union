@@ -1,5 +1,13 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-29
+
+### Français
+- Deux nouvelles icônes au trait, prêtes avant la sortie des apps : Indiana Notes (et sa version d'essai) et Magnum P.A.
+
+### English
+- Two new line icons, ready before the apps are released: Indiana Notes (and its test version) and Magnum P.A.
+
 ## 0.1 — 2026-12-24
 
 ### Français
