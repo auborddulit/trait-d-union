@@ -1,5 +1,17 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-30
+
+### Français
+- Nouvelle icône au trait, prête avant la sortie de l'app : Mardi McFly (et sa version d'essai), un calendrier de bureau à chiffres.
+- L'icône de Mardi McFly peut afficher le jour : le pack contient un dessin par jour du mois, pour les lanceurs qui savent s'en servir. Paillasson ne le fait pas encore : il montre l'icône fixe.
+- La version d'essai de Magnum P.A. a maintenant son icône.
+
+### English
+- New line icon, ready before the app is released: Mardi McFly (and its test version), a desk calendar with digits.
+- The Mardi McFly icon can show the date: the pack holds one drawing per day of the month, for launchers that support it. Paillasson does not yet: it shows the fixed icon.
+- The test version of Magnum P.A. now has its icon.
+
 ## 0.1 — 2026-12-29
 
 ### Français

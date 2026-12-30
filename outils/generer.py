@@ -12,6 +12,11 @@ Une app dont le dessin n'existe pas encore est simplement sautée : son icône a
 Les « autres icônes » (apps d'autres éditeurs, absentes d'Arcticons) sont dessinées dans ce dépôt,
 sous branding/autres/, et forment une deuxième catégorie du pack.
 
+Une app de calendrier peut avoir en plus une icône qui affiche le jour : avec « jours » dans
+sources.json (le début du nom de ses 31 dessins, <jours>01.svg à <jours>31.svg), l'outil ajoute les
+icônes <jours>1 à <jours>31 et une ligne <calendar> dans appfilter.xml. Les lanceurs qui savent le
+faire montrent alors le dessin du jour ; les autres gardent l'icône fixe.
+
 Utilisation :
     python3 outils/generer.py SORTIE            # télécharge les dessins
     python3 outils/generer.py SORTIE --local D   # prend les dessins dans le dossier D (essais)
@@ -250,6 +255,28 @@ def echapper(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace("'", "\\'").replace('"', '\\"')
 
 
+def dessins_des_jours(entree, lire):
+    """Les 31 icônes du jour d'une app de calendrier : {nom de l'icône: VectorDrawable}.
+
+    C'est tout ou rien : s'il manque un seul jour, l'app garde son icône fixe tous les jours du mois.
+    Les dessins sont rangés avec deux chiffres (« _07 ») ; les lanceurs cherchent l'icône sans le zéro
+    (« _7 »), comme dans Arcticons.
+    """
+    prefixe = entree["jours"]
+    if not re.fullmatch(r"[a-z][a-z0-9_]*_", prefixe):
+        sys.exit(f"« jours » invalide pour {entree['nom']} : {prefixe} (attendu : un nom qui finit par « _ »)")
+    vecteurs = {}
+    for jour in range(1, 32):
+        texte, _ = lire(f"{prefixe}{jour:02d}")
+        if texte is None:
+            raise DessinRefuse(f"il manque le dessin {prefixe}{jour:02d}")
+        try:
+            vecteurs[f"{prefixe}{jour}"] = svg_en_vector(texte)
+        except (DessinRefuse, ET.ParseError) as e:
+            raise DessinRefuse(f"dessin {prefixe}{jour:02d} : {e}")
+    return vecteurs
+
+
 def composants(entree):
     paquets = [entree["paquet"]] + [entree["paquet"] + v for v in entree.get("variantes", [])]
     # Activité de lancement inconnue : on met le paquet à sa place. Paillasson, qui compare aussi
@@ -267,6 +294,7 @@ def generer(sortie, local=None):
     (Path(sortie) / "assets").mkdir(parents=True, exist_ok=True)
 
     presentes, sautees, empreinte = [], [], hashlib.sha256()
+    avec_jours, noms_pris = set(), set()
     pack = dict(config["pack"], nom=config["pack"]["nom"])
     autres = [dict(e, autre=True) for e in config.get("autres", [])]
     for entree in config["apps"] + [pack] + autres:
@@ -274,13 +302,14 @@ def generer(sortie, local=None):
         if not re.fullmatch(r"[a-z][a-z0-9_]*", dessin):
             sys.exit(f"Nom de dessin invalide pour Android : {dessin}")
         if entree is pack:
-            texte, origine = lire_local(RACINE / "branding" / "arcticons", dessin)
+            lire = lambda d: lire_local(RACINE / "branding" / "arcticons", d)
         elif entree.get("autre"):
-            texte, origine = lire_local(RACINE / "branding" / "autres", dessin)
+            lire = lambda d: lire_local(RACINE / "branding" / "autres", d)
         elif local:
-            texte, origine = lire_local(local, dessin)
+            lire = lambda d: lire_local(local, d)
         else:
-            texte, origine = telecharger(entree["depot"], dessin)
+            lire = lambda d, depot=entree["depot"]: telecharger(depot, d)
+        texte, origine = lire(dessin)
         if texte is None:
             sautees.append(f"{entree['nom']} (pas encore de dessin au trait)")
             continue
@@ -289,10 +318,22 @@ def generer(sortie, local=None):
         except (DessinRefuse, ET.ParseError) as e:
             sautees.append(f"{entree['nom']} ({e})")
             continue
-        (res / "drawable" / f"{dessin}.xml").write_text(vecteur, "utf-8")
-        empreinte.update(vecteur.encode())
+        a_ecrire = {dessin: vecteur}
+        if entree.get("jours"):
+            try:
+                a_ecrire.update(dessins_des_jours(entree, lire))
+                avec_jours.add(dessin)
+            except DessinRefuse as e:
+                sautees.append(f"{entree['nom']}, icône du jour ({e}) : l'icône fixe reste")
+        deja = noms_pris.intersection(a_ecrire)
+        if deja:
+            sys.exit(f"Deux icônes portent le même nom : {', '.join(sorted(deja))}")
+        noms_pris.update(a_ecrire)
+        for nom, v in a_ecrire.items():
+            (res / "drawable" / f"{nom}.xml").write_text(v, "utf-8")
+            empreinte.update(v.encode())
         presentes.append(entree)
-        print(f"  ✓ {entree['nom']} ← {origine}")
+        print(f"  ✓ {entree['nom']} ← {origine}" + (" + les 31 icônes du jour" if dessin in avec_jours else ""))
 
     for s in sautees:
         print(f"  · sauté : {s}")
@@ -305,6 +346,9 @@ def generer(sortie, local=None):
     for e in presentes:
         filtre.append(f"    <!-- {echapper(e['nom'])} -->")
         filtre += [f'    <item component="{c}" drawable="{e["dessin"]}" />' for c in composants(e)]
+        if e["dessin"] in avec_jours:
+            # L'icône du jour : le lanceur prend <prefix> suivi du jour du mois, de 1 à 31.
+            filtre += [f'    <calendar component="{c}" prefix="{e["jours"]}" />' for c in composants(e)]
     filtre.append("</resources>\n")
     filtre = "\n".join(filtre)
     (res / "xml" / "appfilter.xml").write_text(filtre, "utf-8")
