@@ -8,7 +8,8 @@ Un pack d'icônes au trait pour mes apps Android, dans le style [Arcticons](http
 
 ## Ce qu'elle fait
 
-- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes et Magnum P.A.
+- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A. et Mardi McFly.
+- Pour Mardi McFly, le calendrier, elle a aussi **une icône par jour du mois** : un lanceur qui sait s'en servir affiche le jour, « 30 » le 30. Paillasson ne le fait pas encore : il montre l'icône fixe, « 88 ».
 - Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Trait d'Union comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Trait d'Union.
 - Elle marche aussi seule, avec n'importe quel lanceur qui lit les packs d'icônes (format ADW / Nova).
 
@@ -25,6 +26,8 @@ Chaque app range son dessin au trait dans son propre dépôt, sous `branding/arc
 Une app qui n'a pas encore de dessin est sautée. Son icône arrive toute seule à la fabrication suivante.
 
 **Ajouter une app** : une ligne dans `sources.json`, avec le dépôt, le nom du dessin, l'identifiant de l'app et son activité de lancement.
+
+**Icône qui affiche le jour** (app de calendrier) : l'app range 31 dessins de plus à côté du premier, `<nom>_01.svg` à `<nom>_31.svg`, et sa ligne de `sources.json` reçoit `"jours": "<nom>_"`. Le pack écrit alors une ligne `calendar` dans `appfilter.xml`, comme Arcticons. S'il manque un seul des 31 dessins, l'app garde son icône fixe.
 
 ### Autres icônes
 
@@ -59,6 +62,7 @@ A line icon pack for my Android apps, in the [Arcticons](https://github.com/Arct
 *All your apps, in a single stroke.*
 
 - Use it with Paillasson as a **fallback pack** next to Arcticons, or alone with any launcher that reads ADW / Nova icon packs.
+- Mardi McFly, the calendar, also gets one icon per day of the month (a `calendar` entry in `appfilter.xml`): launchers that support it show today's date. Paillasson does not yet and shows the fixed icon.
 - An “Other icons” category adds original line drawings (not the brands' logos) for third-party apps missing from Arcticons.
 - The icons come from each app's repository (`branding/arcticons/<name>.svg`) and are fetched at every build and once a week (see `sources.json` and `outils/generer.py`).
 - Privacy: nothing leaves the phone; the app has no permission at all.
