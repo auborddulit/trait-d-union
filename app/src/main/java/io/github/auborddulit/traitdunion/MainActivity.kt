@@ -30,7 +30,7 @@ import io.github.auborddulit.kit.ModeTheme
 enum class Ecran { ACCUEIL, REGLAGES, A_PROPOS, QUOI_DE_NEUF }
 
 /**
- * Trait d'Union est d'abord un pack d'icônes : les lanceurs lisent directement ses ressources
+ * Mister Trait est d'abord un pack d'icônes : les lanceurs lisent directement ses ressources
  * (appfilter.xml et les dessins). Cette activité montre seulement les icônes et le mode d'emploi.
  */
 class MainActivity : ComponentActivity() {

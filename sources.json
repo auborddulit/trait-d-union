@@ -7,7 +7,7 @@
     {"nom": "Paillasson", "depot": "paillasson", "dessin": "paillasson", "paquet": "fr.auborddulit.paillasson", "activite": "fr.auborddulit.paillasson.settings.SettingsActivity"},
     {"nom": "Inspector Widget", "depot": "inspector-widget", "dessin": "inspector_widget", "paquet": "fr.auborddulit.inspectorwidget", "activite": "fr.auborddulit.inspectorwidget.MainActivity"},
     {"nom": "Gust Busters", "depot": "gust-busters", "dessin": "gust_busters", "paquet": "net.auborddulit.afwind", "activite": "net.gitsaibot.af.AfIntro", "variantes": [".debug"]},
-    {"nom": "Ticketoscope", "depot": "ticketoscope", "dessin": "ticketoscope", "paquet": "fr.ticketoscope", "activite": "fr.ticketoscope.MainActivity"},
+    {"nom": "Hannibal Lecteur", "depot": "ticketoscope", "dessin": "hannibal_lecteur", "paquet": "fr.ticketoscope", "activite": "fr.ticketoscope.MainActivity"},
     {"nom": "The French Tchou", "depot": "the-french-tchou", "dessin": "the_french_tchou", "paquet": "io.github.auborddulit.tchou", "activite": "io.github.auborddulit.tchou.MainActivity", "variantes": [".dev"]},
     {"nom": "Harry Popote", "depot": "harry-popote", "dessin": "harry_popote", "paquet": "io.github.auborddulit.harrypopote", "activite": "de.lukasneugebauer.nextcloudcookbook.core.presentation.MainActivity", "variantes": [".debug"]},
     {"nom": "All Your Tank", "depot": "all-your-tank", "dessin": "all_your_tank", "paquet": "fr.allyourtank.app", "activite": "fr.allyourtank.app.MainActivity"},
@@ -18,7 +18,7 @@
     {"nom": "Mardi McFly", "depot": "mardi-mcfly", "dessin": "mardi_mcfly", "jours": "mardi_mcfly_", "echelle": 0.879, "paquet": "io.github.auborddulit.mardimcfly", "activite": "io.github.auborddulit.mardimcfly.MainActivity", "variantes": [".dev"]},
     {"nom": "John McClean", "depot": "john-mcclean", "dessin": "john_mcclean", "paquet": "io.github.auborddulit.johnmcclean", "activite": "io.github.auborddulit.johnmcclean.MainActivity", "variantes": [".essai"]}
   ],
-  "pack": {"nom": "Trait d'Union", "dessin": "trait_d_union", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev", ".noir", ".dev.noir"]},
+  "pack": {"nom": "Mister Trait", "dessin": "mister_trait", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev", ".noir", ".dev.noir"]},
   "_autres": "Autres icônes : des apps d'autres éditeurs qui n'ont pas d'icône dans Arcticons. Dessins originaux (pas les logos des marques), rangés dans branding/autres/. Sans « activite » connue, seul un lanceur qui compare le paquet (comme Paillasson) les reconnaît.",
   "autres": [
     {"nom": "La Fourche", "dessin": "la_fourche", "paquet": "fr.lafourche.app.release"},

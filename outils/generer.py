@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fabrique les ressources du pack d'icônes Trait d'Union.
+"""Fabrique les ressources du pack d'icônes Mister Trait.
 
 Pour chaque app de sources.json, l'outil :
   1. récupère son dessin au trait branding/arcticons/<dessin>.svg sur GitHub (branche par défaut) ;
@@ -171,7 +171,7 @@ def _style(e, parent):
 def _couleur(v):
     if v in (None, "none", "transparent"):
         return None
-    # La couleur du dessin est ignorée : le pack est tout blanc, ou tout noir pour Trait d'Union noir
+    # La couleur du dessin est ignorée : le pack est tout blanc, ou tout noir pour Mister Trait noir
     # (app/src/blanc et app/src/noir).
     return "@color/tdu_trait"
 
@@ -360,7 +360,7 @@ def generer(sortie, local=None):
     (res / "xml" / "appfilter.xml").write_text(filtre, "utf-8")
     (Path(sortie) / "assets" / "appfilter.xml").write_text(filtre, "utf-8")
 
-    liste = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>", "    <version>1</version>", '    <category title="Trait d\'Union" />']
+    liste = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>", "    <version>1</version>", '    <category title="Mister Trait" />']
     liste += [f'    <item drawable="{e["dessin"]}" />' for e in presentes if not e.get("autre")]
     if les_autres:
         liste.append('    <category title="Autres icônes" />')

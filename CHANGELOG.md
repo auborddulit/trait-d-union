@@ -1,5 +1,17 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-31 · Mister Trait
+
+### Français
+- Trait d'Union s'appelle maintenant Mister Trait, et le pack noir Mister Trait noir. La mise à jour s'installe par-dessus, sans rien régler de nouveau.
+- Nouvelle icône : une grosse chaîne avec une icône d'app en médaillon.
+- Ticketoscope s'appelle maintenant Hannibal Lecteur, avec sa nouvelle icône.
+
+### English
+- Trait d'Union is now called Mister Trait, and the black pack Mister Trait noir. The update installs over it, with nothing to set up again.
+- New icon: a heavy chain with an app icon as its medallion.
+- Ticketoscope is now called Hannibal Lecteur, with its new icon.
+
 ## 0.1 — 2026-12-31
 
 ### Français

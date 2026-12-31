@@ -188,7 +188,7 @@ fun EcranReglages(
     Column(Modifier.fillMaxSize()) {
         EnTeteSecondaire(stringResource(KitR.string.kit_reglages), onRetour)
         Defilant {
-            // Trait d'Union n'a pas de réglage à lui : on commence par l'apparence (guide de style, § 7).
+            // Mister Trait n'a pas de réglage à lui : on commence par l'apparence (guide de style, § 7).
             SectionApparence(mode, onMode, accent, onAccent)
             if (choixLangueDisponible) {
                 var langue by remember { mutableStateOf(langueActuelle(context)) }
