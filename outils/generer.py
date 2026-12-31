@@ -171,8 +171,9 @@ def _style(e, parent):
 def _couleur(v):
     if v in (None, "none", "transparent"):
         return None
-    # Le pack est tout blanc, comme Arcticons : la couleur du dessin est ignorée.
-    return "#FFFFFFFF"
+    # La couleur du dessin est ignorée : le pack est tout blanc, ou tout noir pour Trait d'Union noir
+    # (app/src/blanc et app/src/noir).
+    return "@color/tdu_trait"
 
 
 def _enfants(e, style, ind):
@@ -210,7 +211,8 @@ def _enfants(e, style, ind):
     return lignes
 
 
-def svg_en_vector(texte):
+def svg_en_vector(texte, echelle=1):
+    """Convertit un dessin. « echelle » le réduit ou l'agrandit autour de son centre ; le trait garde son épaisseur."""
     racine = ET.fromstring(texte)
     if racine.tag != SVG + "svg":
         raise DessinRefuse("ce n'est pas un fichier SVG")
@@ -221,6 +223,10 @@ def svg_en_vector(texte):
     corps = _enfants(racine, style, "    ")
     if not corps:
         raise DessinRefuse("dessin vide")
+    if echelle != 1:
+        corps = [re.sub(r'(android:strokeWidth=")([^"]+)', lambda m: m.group(1) + _nombre(float(m.group(2)) / echelle), x) for x in corps]
+        corps = [f'    <group\n        android:pivotX="{_nombre(vb[2] / 2)}"\n        android:pivotY="{_nombre(vb[3] / 2)}"\n'
+                 f'        android:scaleX="{_nombre(echelle)}"\n        android:scaleY="{_nombre(echelle)}">'] + corps + ["    </group>"]
     return (
         '<?xml version="1.0" encoding="utf-8"?>\n'
         "<!-- Fichier fabriqué par outils/generer.py : ne pas modifier à la main. -->\n"
@@ -271,7 +277,7 @@ def dessins_des_jours(entree, lire):
         if texte is None:
             raise DessinRefuse(f"il manque le dessin {prefixe}{jour:02d}")
         try:
-            vecteurs[f"{prefixe}{jour}"] = svg_en_vector(texte)
+            vecteurs[f"{prefixe}{jour}"] = svg_en_vector(texte, entree.get("echelle", 1))
         except (DessinRefuse, ET.ParseError) as e:
             raise DessinRefuse(f"dessin {prefixe}{jour:02d} : {e}")
     return vecteurs
@@ -314,7 +320,7 @@ def generer(sortie, local=None):
             sautees.append(f"{entree['nom']} (pas encore de dessin au trait)")
             continue
         try:
-            vecteur = svg_en_vector(texte)
+            vecteur = svg_en_vector(texte, entree.get("echelle", 1))
         except (DessinRefuse, ET.ParseError) as e:
             sautees.append(f"{entree['nom']} ({e})")
             continue

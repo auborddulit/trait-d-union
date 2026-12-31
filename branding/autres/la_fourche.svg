@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
   <!-- La Fourche, style Arcticons : une fourche plantée dans une butte du potager, des fanes de carottes qui sortent de terre. Dessin original, pas le logo de la marque. -->
-  <path d="M20.85 4 H27.15"/>
-  <path d="M24 4 V20.8"/>
-  <path d="M17.7 33.4 V22.9 A2.1 2.1 0 0 1 19.8 20.8 H28.2 A2.1 2.1 0 0 1 30.3 22.9 V33.4"/>
-  <path d="M21.9 20.8 V33.4"/>
-  <path d="M26.1 20.8 V33.4"/>
-  <path d="M4 40C10 33 38 33 44 40"/>
-  <path d="M10 37L8 31M11 36.5L12 30.5M13 36L15.5 31"/>
-  <path d="M35 36L33 30.5M36.5 36.5L37 30.5M38 37L41 31.5"/>
+  <path d="M21.012 6.924H26.988"/>
+  <path d="M24 6.924V22.862"/>
+  <path d="M18.023 34.815V24.854A1.992 1.992 0 0 1 20.016 22.862H27.984A1.992 1.992 0 0 1 29.977 24.854V34.815"/>
+  <path d="M22.008 22.862V34.815"/>
+  <path d="M25.992 22.862V34.815"/>
+  <path d="M5.026 41.076C10.718 34.436 37.282 34.436 42.974 41.076"/>
+  <path d="M10.718 38.23L8.821 32.538M11.667 37.756L12.616 32.064M13.564 37.282L15.936 32.538"/>
+  <path d="M34.436 37.282L32.538 32.064M35.859 37.756L36.333 32.064M37.282 38.23L40.128 33.012"/>
 </svg>

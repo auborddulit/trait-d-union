@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
   <!-- Courses U, style Arcticons : un chariot de courses devant la voiture du drive. Dessin original, pas le logo de la marque. -->
-  <path d="M3 14 H5.25 L7.88 24.5 H18 L20.25 17 H6.38"/>
-  <path d="M10.95 27.5 A1.2 1.2 0 1 1 8.55 27.5 A1.2 1.2 0 1 1 10.95 27.5 Z"/>
-  <path d="M17.7 27.5 A1.2 1.2 0 1 1 15.3 27.5 A1.2 1.2 0 1 1 17.7 27.5 Z"/>
-  <path d="M19 34.2 V29.95 L22.4 24.85 H32.6 L36.85 29.1 H41.1 A1.7 1.7 0 0 1 42.8 30.8 V34.2 Z"/>
-  <path d="M22.4 24.85 V29.1 H36.85"/>
-  <path d="M28.35 24.85 V29.1"/>
-  <path d="M26.23 34.2 A2.12 2.12 0 1 1 21.98 34.2 A2.12 2.12 0 1 1 26.23 34.2 Z"/>
-  <path d="M39.83 34.2 A2.12 2.12 0 1 1 35.58 34.2 A2.12 2.12 0 1 1 39.83 34.2 Z"/>
-  <path d="M3 38H44"/>
+  <path d="M3.5 12H5.75L8.38 22.5H18.5L20.75 15H6.88"/>
+  <path d="M11.45 25.5A1.2 1.2 0 1 1 9.05 25.5A1.2 1.2 0 1 1 11.45 25.5Z"/>
+  <path d="M18.2 25.5A1.2 1.2 0 1 1 15.8 25.5A1.2 1.2 0 1 1 18.2 25.5Z"/>
+  <path d="M19.5 32.2V27.95L22.9 22.85H33.1L37.35 27.1H41.6A1.7 1.7 0 0 1 43.3 28.8V32.2Z"/>
+  <path d="M22.9 22.85V27.1H37.35"/>
+  <path d="M28.85 22.85V27.1"/>
+  <path d="M26.73 32.2A2.12 2.12 0 1 1 22.48 32.2A2.12 2.12 0 1 1 26.73 32.2Z"/>
+  <path d="M40.33 32.2A2.12 2.12 0 1 1 36.08 32.2A2.12 2.12 0 1 1 40.33 32.2Z"/>
+  <path d="M3.5 36H44.5"/>
 </svg>

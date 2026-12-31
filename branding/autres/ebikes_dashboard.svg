@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
   <!-- eBikes Dashboard, style Arcticons : un compteur de vitesse au-dessus d'un vélo. Dessin original, pas le logo de la marque. -->
-  <path d="M14 15A10 10 0 0 1 34 15"/>
-  <path d="M17.94 11.5L15.34 10"/>
-  <path d="M24 8L24 5"/>
-  <path d="M30.06 11.5L32.66 10"/>
-  <path d="M24 15L28.59 8.45"/>
-  <path d="M25.2 15A1.2 1.2 0 1 1 22.8 15A1.2 1.2 0 1 1 25.2 15Z"/>
-  <path d="M20 34A8 8 0 1 1 4 34A8 8 0 1 1 20 34Z"/>
-  <path d="M44 34A8 8 0 1 1 28 34A8 8 0 1 1 44 34Z"/>
-  <path d="M12 34L19 22H31L36 34"/>
-  <path d="M19 22L24 34H12"/>
-  <path d="M31 22L29 17H26"/>
-  <path d="M16 19H21"/>
+  <path d="M14.642 16.046A9.358 9.358 0 0 1 33.358 16.046"/>
+  <path d="M18.329 12.771L15.896 11.367"/>
+  <path d="M24 9.495L24 6.688"/>
+  <path d="M29.671 12.771L32.104 11.367"/>
+  <path d="M24 16.046L28.295 9.917"/>
+  <path d="M25.123 16.046A1.123 1.123 0 1 1 22.877 16.046A1.123 1.123 0 1 1 25.123 16.046Z"/>
+  <path d="M20.257 33.826A7.486 7.486 0 1 1 5.284 33.826A7.486 7.486 0 1 1 20.257 33.826Z"/>
+  <path d="M42.716 33.826A7.486 7.486 0 1 1 27.743 33.826A7.486 7.486 0 1 1 42.716 33.826Z"/>
+  <path d="M12.771 33.826L19.321 22.596H30.55L35.229 33.826"/>
+  <path d="M19.321 22.596L24 33.826H12.771"/>
+  <path d="M30.55 22.596L28.679 17.917H25.872"/>
+  <path d="M16.514 19.789H21.193"/>
 </svg>
