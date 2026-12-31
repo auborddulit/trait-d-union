@@ -1,5 +1,5 @@
 {
-  "_lisezmoi": "Les apps du pack. Pour en ajouter une : son dépôt, le nom de son dessin au trait (branding/arcticons/<dessin>.svg), son identifiant et son activité de lancement. Les « variantes » sont les identifiants des versions d'essai (.dev, .debug, .essai). « jours », pour une app de calendrier : le début du nom de ses 31 dessins du jour (<jours>01.svg à <jours>31.svg), pour l'icône qui affiche le jour.",
+  "_lisezmoi": "Les apps du pack. Pour en ajouter une : son dépôt, le nom de son dessin au trait (branding/arcticons/<dessin>.svg), son identifiant et son activité de lancement. Les « variantes » sont les identifiants des versions d'essai (.dev, .debug, .essai). « jours », pour une app de calendrier : le début du nom de ses 31 dessins du jour (<jours>01.svg à <jours>31.svg), pour l'icône qui affiche le jour. « echelle » : réduit ou agrandit le dessin dans le pack seulement, autour de son centre, quand l'app garde une autre taille chez elle (1 = tel quel).",
   "apps": [
     {"nom": "Dirty Hurry", "depot": "dirty-hurry", "dessin": "dirty_hurry", "paquet": "io.github.auborddulit.dirtyhurry", "activite": "io.github.auborddulit.dirtyhurry.MainActivity"},
     {"nom": "Task Norris", "depot": "task-norris", "dessin": "task_norris", "paquet": "io.github.auborddulit.tasknorris", "activite": "io.github.auborddulit.tasknorris.MainActivity", "variantes": [".debug"]},
@@ -15,9 +15,10 @@
     {"nom": "Mairie Poppins", "depot": "mairie-poppins", "dessin": "mairie_poppins", "paquet": "io.github.auborddulit.mairiepoppins", "activite": "io.github.auborddulit.mairiepoppins.MainActivity", "variantes": [".essai"]},
     {"nom": "Indiana Notes", "depot": "indiana-notes", "dessin": "indiana_notes", "paquet": "io.github.auborddulit.indiananotes", "activite": "io.github.auborddulit.indiananotes.MainActivity", "variantes": [".dev"]},
     {"nom": "Magnum P.A.", "depot": "magnum-pa", "dessin": "magnum_pa", "paquet": "io.github.auborddulit.magnumpa", "activite": "io.github.auborddulit.magnumpa.MainActivity", "variantes": [".essai"]},
-    {"nom": "Mardi McFly", "depot": "mardi-mcfly", "dessin": "mardi_mcfly", "jours": "mardi_mcfly_", "paquet": "io.github.auborddulit.mardimcfly", "activite": "io.github.auborddulit.mardimcfly.MainActivity", "variantes": [".dev"]}
+    {"nom": "Mardi McFly", "depot": "mardi-mcfly", "dessin": "mardi_mcfly", "jours": "mardi_mcfly_", "echelle": 0.879, "paquet": "io.github.auborddulit.mardimcfly", "activite": "io.github.auborddulit.mardimcfly.MainActivity", "variantes": [".dev"]},
+    {"nom": "John McClean", "depot": "john-mcclean", "dessin": "john_mcclean", "paquet": "io.github.auborddulit.johnmcclean", "activite": "io.github.auborddulit.johnmcclean.MainActivity", "variantes": [".essai"]}
   ],
-  "pack": {"nom": "Trait d'Union", "dessin": "trait_d_union", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev"]},
+  "pack": {"nom": "Trait d'Union", "dessin": "trait_d_union", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev", ".noir", ".dev.noir"]},
   "_autres": "Autres icônes : des apps d'autres éditeurs qui n'ont pas d'icône dans Arcticons. Dessins originaux (pas les logos des marques), rangés dans branding/autres/. Sans « activite » connue, seul un lanceur qui compare le paquet (comme Paillasson) les reconnaît.",
   "autres": [
     {"nom": "La Fourche", "dessin": "la_fourche", "paquet": "fr.lafourche.app.release"},

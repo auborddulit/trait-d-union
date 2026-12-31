@@ -50,6 +50,17 @@ android {
         }
     }
 
+    // Deux packs, fabriqués ensemble avec les mêmes dessins : trait blanc (Trait d'Union), et trait noir
+    // pour les fonds d'écran clairs (Trait d'Union noir, une app à part, comme chez Arcticons).
+    flavorDimensions += "trait"
+    productFlavors {
+        create("blanc") { dimension = "trait" }
+        create("noir") {
+            dimension = "trait"
+            applicationIdSuffix = ".noir"
+        }
+    }
+
     signingConfigs {
         create("tdu") {
             if (keystoreFile != null) {
@@ -101,6 +112,14 @@ android {
         includeInApk = false
         includeInBundle = false
     }
+}
+
+// L'APK au trait noir, sous le nom publié à côté de TraitDUnion.apk (.github/workflows/build.yml).
+val preparerNoir by tasks.registering(Copy::class) {
+    dependsOn("assembleNoirRelease")
+    from(layout.buildDirectory.file("outputs/apk/noir/release/app-noir-release.apk"))
+    into(layout.buildDirectory.dir("noir"))
+    rename { "TraitDUnionNoir.apk" }
 }
 
 tasks.named("preBuild") {

@@ -8,9 +8,10 @@ Un pack d'icônes au trait pour mes apps Android, dans le style [Arcticons](http
 
 ## Ce qu'elle fait
 
-- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A. et Mardi McFly.
+- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A., Mardi McFly et John McClean.
 - Pour Mardi McFly, le calendrier, elle a aussi **une icône par jour du mois** : un lanceur qui sait s'en servir affiche le jour, « 30 » le 30. Paillasson ne le fait pas encore : il montre l'icône fixe, « 88 ».
 - Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Trait d'Union comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Trait d'Union.
+- **Trait d'Union noir** : les mêmes icônes au trait noir, pour un fond d'écran clair. C'est une app à part, à installer à la place de la première ou à côté.
 - Elle marche aussi seule, avec n'importe quel lanceur qui lit les packs d'icônes (format ADW / Nova).
 
 <p><img src="docs/apercu.png" width="420" alt="Écran d'accueil de Trait d'Union, en clair et en sombre"></p>
@@ -29,6 +30,8 @@ Une app qui n'a pas encore de dessin est sautée. Son icône arrive toute seule 
 
 **Icône qui affiche le jour** (app de calendrier) : l'app range 31 dessins de plus à côté du premier, `<nom>_01.svg` à `<nom>_31.svg`, et sa ligne de `sources.json` reçoit `"jours": "<nom>_"`. Le pack écrit alors une ligne `calendar` dans `appfilter.xml`, comme Arcticons. S'il manque un seul des 31 dessins, l'app garde son icône fixe.
 
+**Taille** : tous les dessins suivent la taille commune du guide de style (kit graphisme, § 2). Si une app garde un dessin plus grand chez elle, `"echelle"` le réduit dans le pack seulement.
+
 ### Autres icônes
 
 Une deuxième catégorie donne une icône au trait à des apps d'autres éditeurs qui n'en ont pas dans Arcticons : La Fourche, Courses U, GF Connect, eBikes Dashboard, Phaserunner, PanneauPocket, Zettle, Libre SMS Backup, Anton Paar Homebrew et KBHB.
@@ -39,7 +42,7 @@ Une deuxième catégorie donne une icône au trait à des apps d'autres éditeur
 
 ## Installer
 
-Télécharge `TraitDUnion.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le.
+Télécharge `TraitDUnion.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le. Pour le trait noir, prends `TraitDUnionNoir.apk`.
 
 Chaque demande de fusion fournit aussi une **appli d'essai** (`….traitdunion.dev`, qui s'installe à côté de la vraie), à prendre dans l'onglet *Actions* (artefact `apk-essai`).
 
@@ -63,6 +66,7 @@ A line icon pack for my Android apps, in the [Arcticons](https://github.com/Arct
 
 - Use it with Paillasson as a **fallback pack** next to Arcticons, or alone with any launcher that reads ADW / Nova icon packs.
 - Mardi McFly, the calendar, also gets one icon per day of the month (a `calendar` entry in `appfilter.xml`): launchers that support it show today's date. Paillasson does not yet and shows the fixed icon.
+- **Trait d'Union noir** holds the same icons in black, for light wallpapers. It is a separate app (`TraitDUnionNoir.apk`).
 - An “Other icons” category adds original line drawings (not the brands' logos) for third-party apps missing from Arcticons.
 - The icons come from each app's repository (`branding/arcticons/<name>.svg`) and are fetched at every build and once a week (see `sources.json` and `outils/generer.py`).
 - Privacy: nothing leaves the phone; the app has no permission at all.

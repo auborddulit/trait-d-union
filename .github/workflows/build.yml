@@ -28,6 +28,10 @@ jobs:
     with:
       nom: Trait d'Union
       fichier: TraitDUnion.apk
+      # Deux APK : le trait blanc, et le trait noir joint à la même version.
+      tache: assembleBlancRelease preparerNoir
+      sortie: app/build/outputs/apk/blanc/release/app-blanc-release.apk
+      joindre: app/build/noir/TraitDUnionNoir.apk
       # Le passage du lundi ne publie que si les icônes ont changé :
       empreinte-contenu: app/genere/empreinte.txt
       signature: |

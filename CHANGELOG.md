@@ -6,11 +6,17 @@
 - L'icône de Mardi McFly est plus grande, comme ses 31 icônes du jour.
 - La version d'essai de Mardi McFly a maintenant son icône.
 - Nouvelle icône : le même dessin au trait, sur fond vert, dans le style commun à toutes mes applis.
+- Nouvelle icône au trait : John McClean.
+- Toutes les icônes ont maintenant la même taille à l'œil. Celle de Mardi McFly est donc un peu réduite.
+- Nouveau : Trait d'Union noir, les mêmes icônes au trait noir pour un fond d'écran clair. C'est une app à part.
 
 ### English
 - The Mardi McFly icon is larger, and so are its 31 icons of the day.
 - The test version of Mardi McFly now has its icon.
 - New icon: the same line drawing, on a green background, in the style shared by all my apps.
+- New line icon: John McClean.
+- All icons now look the same size. The Mardi McFly icon is therefore slightly smaller.
+- New: Trait d'Union noir, the same icons in black for light wallpapers. It is a separate app.
 
 ## 0.1 — 2026-12-30
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleur de toutes les icônes du pack. -->
+    <color name="tdu_trait">#FF000000</color>
+    <string name="app_name" translatable="false">Trait d\'Union noir</string>
+</resources>
