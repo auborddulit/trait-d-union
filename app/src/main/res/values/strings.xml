@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Trait d\'Union</string>
-    <string name="nom_debut" translatable="false">Trait d\'</string>
-    <string name="nom_fin" translatable="false">Union</string>
-    <string name="signature">All your apps, in a single stroke.</string>
+    <string name="app_name" translatable="false">Mister Trait</string>
+    <string name="nom_debut" translatable="false">Mister\u0020</string>
+    <string name="nom_fin" translatable="false">Trait</string>
+    <string name="signature">I pity the colour icon.</string>
 
     <!-- Accueil -->
     <string name="intro">Line icons for your apps, for Paillasson or another launcher.</string>
     <string name="mode_emploi_titre">How to use it</string>
-    <string name="mode_emploi_texte">In Paillasson: Settings → Fallback pack → Trait d\'Union. Apps missing from your first pack will get these icons.</string>
+    <string name="mode_emploi_texte">In Paillasson: Settings → Fallback pack → Mister Trait. Apps missing from your first pack will get these icons.</string>
     <plurals name="nombre_icones">
         <item quantity="one">%d icon</item>
         <item quantity="other">%d icons</item>
@@ -24,7 +24,7 @@
     <string name="langue_francais" translatable="false">Français</string>
     <string name="langue_anglais" translatable="false">English</string>
     <string name="langue_aide">“System” follows the language of your phone.</string>
-    <string name="pied_version" translatable="false">Trait d\'Union %1$s · GPL-3.0</string>
+    <string name="pied_version" translatable="false">Mister Trait %1$s · GPL-3.0</string>
 
     <!-- À propos -->
     <string name="licence_code">Code license</string>

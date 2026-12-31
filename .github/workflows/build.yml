@@ -1,4 +1,4 @@
-# Fabrication de Trait d'Union : la fabrication commune du kit graphisme (guide de style, § 13).
+# Fabrication de Mister Trait : la fabrication commune du kit graphisme (guide de style, § 13).
 # - Demande de fusion : essais + APK d'essai (artefact « apk-essai »), sans la vraie clé.
 # - Fusion dans main : APK signé, publié en vX.Y.N et sous « latest ».
 # Le nom de ce fichier ne change pas : le numéro de fabrication (N, et le versionCode) continue.
@@ -26,12 +26,12 @@ jobs:
       contents: write # seul le travail « Publication » écrit, sans voir la clé
     uses: auborddulit/kit-graphisme-app/.github/workflows/fabriquer-apk.yml@main
     with:
-      nom: Trait d'Union
-      fichier: TraitDUnion.apk
+      nom: Mister Trait
+      fichier: MisterTrait.apk
       # Deux APK : le trait blanc, et le trait noir joint à la même version.
       tache: assembleBlancRelease preparerNoir
       sortie: app/build/outputs/apk/blanc/release/app-blanc-release.apk
-      joindre: app/build/noir/TraitDUnionNoir.apk
+      joindre: app/build/noir/MisterTraitNoir.apk
       # Le passage du lundi ne publie que si les icônes ont changé :
       empreinte-contenu: app/genere/empreinte.txt
       signature: |

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="signature">Toutes tes apps, d\'un seul trait.</string>
+    <string name="signature">J\'ai pitié des icônes en couleur.</string>
 
     <!-- Accueil -->
     <string name="intro">Les icônes au trait de tes apps, pour Paillasson ou un autre lanceur.</string>
     <string name="mode_emploi_titre">Comment l\'utiliser</string>
-    <string name="mode_emploi_texte">Dans Paillasson\u00A0: Réglages → Pack d\'appoint → Trait d\'Union. Les apps absentes de ton premier pack prendront ces icônes.</string>
+    <string name="mode_emploi_texte">Dans Paillasson\u00A0: Réglages → Pack d\'appoint → Mister Trait. Les apps absentes de ton premier pack prendront ces icônes.</string>
     <plurals name="nombre_icones">
         <item quantity="one">%d icône</item>
         <item quantity="other">%d icônes</item>

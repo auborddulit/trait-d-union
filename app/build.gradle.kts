@@ -50,8 +50,8 @@ android {
         }
     }
 
-    // Deux packs, fabriqués ensemble avec les mêmes dessins : trait blanc (Trait d'Union), et trait noir
-    // pour les fonds d'écran clairs (Trait d'Union noir, une app à part, comme chez Arcticons).
+    // Deux packs, fabriqués ensemble avec les mêmes dessins : trait blanc (Mister Trait), et trait noir
+    // pour les fonds d'écran clairs (Mister Trait noir, une app à part, comme chez Arcticons).
     flavorDimensions += "trait"
     productFlavors {
         create("blanc") { dimension = "trait" }
@@ -114,12 +114,12 @@ android {
     }
 }
 
-// L'APK au trait noir, sous le nom publié à côté de TraitDUnion.apk (.github/workflows/build.yml).
+// L'APK au trait noir, sous le nom publié à côté de MisterTrait.apk (.github/workflows/build.yml).
 val preparerNoir by tasks.registering(Copy::class) {
     dependsOn("assembleNoirRelease")
     from(layout.buildDirectory.file("outputs/apk/noir/release/app-noir-release.apk"))
     into(layout.buildDirectory.dir("noir"))
-    rename { "TraitDUnionNoir.apk" }
+    rename { "MisterTraitNoir.apk" }
 }
 
 tasks.named("preBuild") {

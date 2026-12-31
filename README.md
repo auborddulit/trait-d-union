@@ -1,20 +1,22 @@
 <img src="docs/icon.png" alt="" width="96" align="right">
 
-# Trait d'Union
+# Mister Trait
 
 Un pack d'icônes au trait pour mes apps Android, dans le style [Arcticons](https://github.com/Arcticons-Team/Arcticons), **sans Google et sans compte**.
 
-*Toutes tes apps, d'un seul trait.*
+*J'ai pitié des icônes en couleur.*
+
+Anciennement Trait d'Union.
 
 ## Ce qu'elle fait
 
-- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Ticketoscope, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A., Mardi McFly et John McClean.
+- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Hannibal Lecteur, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A., Mardi McFly et John McClean.
 - Pour Mardi McFly, le calendrier, elle a aussi **une icône par jour du mois** : un lanceur qui sait s'en servir affiche le jour, « 30 » le 30. Paillasson ne le fait pas encore : il montre l'icône fixe, « 88 ».
-- Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Trait d'Union comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Trait d'Union.
-- **Trait d'Union noir** : les mêmes icônes au trait noir, pour un fond d'écran clair. C'est une app à part, à installer à la place de la première ou à côté.
+- Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Mister Trait comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Mister Trait.
+- **Mister Trait noir** : les mêmes icônes au trait noir, pour un fond d'écran clair. C'est une app à part, à installer à la place de la première ou à côté.
 - Elle marche aussi seule, avec n'importe quel lanceur qui lit les packs d'icônes (format ADW / Nova).
 
-<p><img src="docs/apercu.png" width="420" alt="Écran d'accueil de Trait d'Union, en clair et en sombre"></p>
+<p><img src="docs/apercu.png" width="420" alt="Écran d'accueil de Mister Trait, en clair et en sombre"></p>
 
 ### D'où viennent les icônes
 
@@ -42,7 +44,7 @@ Une deuxième catégorie donne une icône au trait à des apps d'autres éditeur
 
 ## Installer
 
-Télécharge `TraitDUnion.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le. Pour le trait noir, prends `TraitDUnionNoir.apk`.
+Télécharge `MisterTrait.apk` depuis la [dernière version](https://github.com/auborddulit/trait-d-union/releases/latest), sur le téléphone, et ouvre-le. Pour le trait noir, prends `MisterTraitNoir.apk`.
 
 Chaque demande de fusion fournit aussi une **appli d'essai** (`….traitdunion.dev`, qui s'installe à côté de la vraie), à prendre dans l'onglet *Actions* (artefact `apk-essai`).
 
@@ -62,11 +64,11 @@ Rien : l'appli n'a pas accès à Internet. Elle n'a aucune permission.
 
 A line icon pack for my Android apps, in the [Arcticons](https://github.com/Arcticons-Team/Arcticons) style, without Google and without an account.
 
-*All your apps, in a single stroke.*
+*I pity the colour icon.* Formerly Trait d'Union.
 
 - Use it with Paillasson as a **fallback pack** next to Arcticons, or alone with any launcher that reads ADW / Nova icon packs.
 - Mardi McFly, the calendar, also gets one icon per day of the month (a `calendar` entry in `appfilter.xml`): launchers that support it show today's date. Paillasson does not yet and shows the fixed icon.
-- **Trait d'Union noir** holds the same icons in black, for light wallpapers. It is a separate app (`TraitDUnionNoir.apk`).
+- **Mister Trait noir** holds the same icons in black, for light wallpapers. It is a separate app (`MisterTraitNoir.apk`).
 - An “Other icons” category adds original line drawings (not the brands' logos) for third-party apps missing from Arcticons.
 - The icons come from each app's repository (`branding/arcticons/<name>.svg`) and are fetched at every build and once a week (see `sources.json` and `outils/generer.py`).
 - Privacy: nothing leaves the phone; the app has no permission at all.

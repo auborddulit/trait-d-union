@@ -2,5 +2,5 @@
 <resources>
     <!-- Couleur de toutes les icônes du pack. -->
     <color name="tdu_trait">#FF000000</color>
-    <string name="app_name" translatable="false">Trait d\'Union noir</string>
+    <string name="app_name" translatable="false">Mister Trait noir</string>
 </resources>
