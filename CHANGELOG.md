@@ -1,5 +1,15 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2026-12-31
+
+### Français
+- L'icône de Mardi McFly est plus grande, comme ses 31 icônes du jour.
+- La version d'essai de Mardi McFly a maintenant son icône.
+
+### English
+- The Mardi McFly icon is larger, and so are its 31 icons of the day.
+- The test version of Mardi McFly now has its icon.
+
 ## 0.1 — 2026-12-30
 
 ### Français
