@@ -10,7 +10,7 @@ Anciennement Trait d'Union.
 
 ## Ce qu'elle fait
 
-- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Hannibal Lecteur, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A., Mardi McFly et John McClean.
+- Elle donne une icône au trait blanc à mes apps : Dirty Hurry, Task Norris, Data Vador, Paillasson, Inspector Widget, Gust Busters, Hannibal Lecteur, The French Tchou, Harry Popote, All Your Tank, MailGyver, Mairie Poppins, Indiana Notes, Magnum P.A., Mardi McFly, John McClean et Scanface.
 - Pour Mardi McFly, le calendrier, elle a aussi **une icône par jour du mois** : un lanceur qui sait s'en servir affiche le jour, « 30 » le 30. Paillasson ne le fait pas encore : il montre l'icône fixe, « 88 ».
 - Elle se marie avec Arcticons : dans Paillasson, choisis Arcticons comme pack d'icônes et Mister Trait comme **pack d'appoint**. Les apps absentes d'Arcticons prennent alors l'icône de Mister Trait.
 - **Mister Trait noir** : les mêmes icônes au trait noir, pour un fond d'écran clair. C'est une app à part, à installer à la place de la première ou à côté.

@@ -1,5 +1,13 @@
 # Journal des changements · Changelog
 
+## 0.1 — 2027-01-01
+
+### Français
+- Nouvelle icône au trait : Scanface.
+
+### English
+- New line icon: Scanface.
+
 ## 0.1 — 2026-12-31 · Mister Trait
 
 ### Français
