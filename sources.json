@@ -16,7 +16,8 @@
     {"nom": "Indiana Notes", "depot": "indiana-notes", "dessin": "indiana_notes", "paquet": "io.github.auborddulit.indiananotes", "activite": "io.github.auborddulit.indiananotes.MainActivity", "variantes": [".dev"]},
     {"nom": "Magnum P.A.", "depot": "magnum-pa", "dessin": "magnum_pa", "paquet": "io.github.auborddulit.magnumpa", "activite": "io.github.auborddulit.magnumpa.MainActivity", "variantes": [".essai"]},
     {"nom": "Mardi McFly", "depot": "mardi-mcfly", "dessin": "mardi_mcfly", "jours": "mardi_mcfly_", "echelle": 0.879, "paquet": "io.github.auborddulit.mardimcfly", "activite": "io.github.auborddulit.mardimcfly.MainActivity", "variantes": [".dev"]},
-    {"nom": "John McClean", "depot": "john-mcclean", "dessin": "john_mcclean", "paquet": "io.github.auborddulit.johnmcclean", "activite": "io.github.auborddulit.johnmcclean.MainActivity", "variantes": [".essai"]}
+    {"nom": "John McClean", "depot": "john-mcclean", "dessin": "john_mcclean", "paquet": "io.github.auborddulit.johnmcclean", "activite": "io.github.auborddulit.johnmcclean.MainActivity", "variantes": [".essai"]},
+    {"nom": "Scanface", "depot": "scanface", "dessin": "scanface", "paquet": "io.github.auborddulit.scanface", "activite": "io.github.auborddulit.scanface.MainActivity", "variantes": [".dev"]}
   ],
   "pack": {"nom": "Mister Trait", "dessin": "mister_trait", "paquet": "io.github.auborddulit.traitdunion", "activite": "io.github.auborddulit.traitdunion.MainActivity", "variantes": [".dev", ".noir", ".dev.noir"]},
   "_autres": "Autres icônes : des apps d'autres éditeurs qui n'ont pas d'icône dans Arcticons. Dessins originaux (pas les logos des marques), rangés dans branding/autres/. Sans « activite » connue, seul un lanceur qui compare le paquet (comme Paillasson) les reconnaît.",
